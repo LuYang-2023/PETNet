@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="380" height="286" viewBox="0 0 380 286">
+<title id="title">Average mAP for EGTEA 25.2% and EK-100 15.5% at tIoU 0.1–0.5</title>
+<desc id="desc">The lines show mAP at each temporal IoU threshold. The numbers above each plot are averages.</desc>
+<style>
+@media (prefers-color-scheme: dark) {
+  rect { fill: #151e2b; stroke: #394858 }
+  path[stroke="#d6e0ec"], path[stroke="#d5e0eb"] { stroke: #394858 }
+  text[fill="#495b72"] { fill: #b5c4d8 }
+  text[fill="#142c47"] { fill: #e6edf5 }
+  [fill="#1f57bc"] { fill: #86baff }
+  [stroke="#1f57bc"] { stroke: #86baff }
+  [fill="#007b70"] { fill: #62ddca }
+  [stroke="#007b70"] { stroke: #62ddca }
+  [stroke="white"] { stroke: #151e2b }
+}
+</style>
+<rect x=".6" y=".6" width="378.8" height="284.8" rx="12" fill="#f8fafc" stroke="#d6e0ec" stroke-width="1.2"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<path d="M190 15 V63" stroke="#d5e0eb"/>
+<text x="17" y="91" font-size="12" font-weight="600" text-anchor="start" fill="#495b72">mAP (%)</text>
+<text x="196" y="275" font-size="12" font-weight="600" text-anchor="middle" fill="#495b72">Temporal IoU</text>
+<path d="M42 231.0 H350" fill="none" stroke="#d6e0ec" stroke-width="1"/>
+<text x="32" y="235.0" font-size="12" font-weight="500" text-anchor="end" fill="#495b72">0</text>
+<path d="M42 199.5 H350" fill="none" stroke="#d6e0ec" stroke-width="1"/>
+<text x="32" y="203.5" font-size="12" font-weight="500" text-anchor="end" fill="#495b72">8</text>
+<path d="M42 168.0 H350" fill="none" stroke="#d6e0ec" stroke-width="1"/>
+<text x="32" y="172.0" font-size="12" font-weight="500" text-anchor="end" fill="#495b72">16</text>
+<path d="M42 136.5 H350" fill="none" stroke="#d6e0ec" stroke-width="1"/>
+<text x="32" y="140.5" font-size="12" font-weight="500" text-anchor="end" fill="#495b72">24</text>
+<path d="M42 105.0 H350" fill="none" stroke="#d6e0ec" stroke-width="1"/>
+<text x="32" y="109.0" font-size="12" font-weight="500" text-anchor="end" fill="#495b72">32</text>
+<text x="42" y="252" font-size="12" font-weight="500" text-anchor="middle" fill="#495b72">0.1</text>
+<text x="119" y="252" font-size="12" font-weight="500" text-anchor="middle" fill="#495b72">0.2</text>
+<text x="196" y="252" font-size="12" font-weight="500" text-anchor="middle" fill="#495b72">0.3</text>
+<text x="273" y="252" font-size="12" font-weight="500" text-anchor="middle" fill="#495b72">0.4</text>
+<text x="350" y="252" font-size="12" font-weight="500" text-anchor="middle" fill="#495b72">0.5</text>
+<g fill="#1f57bc">
+<circle cx="24" cy="24" r="4.2" stroke="white" stroke-width="1.25"/>
+<text x="37" y="29" font-size="15" font-weight="680" text-anchor="start" fill="#142c47">EGTEA</text>
+<text x="20" y="62" font-size="28" font-weight="700" text-anchor="start" fill="#1f57bc">25.2%</text>
+<text x="112" y="61" font-size="12" font-weight="500" text-anchor="start" fill="#495b72">avg. mAP</text>
+<polyline stroke="#1f57bc" stroke-width="2.6" stroke-linejoin="round" fill="none" points="42,113.66 119,119.18 196,129.02 273,140.44 350,156.19"/>
+<circle cx="42" cy="113.66" r="4.2" stroke="white" stroke-width="1.25"/>
+<circle cx="119" cy="119.18" r="4.2" stroke="white" stroke-width="1.25"/>
+<circle cx="196" cy="129.02" r="4.2" stroke="white" stroke-width="1.25"/>
+<circle cx="273" cy="140.44" r="4.2" stroke="white" stroke-width="1.25"/>
+<circle cx="350" cy="156.19" r="4.2" stroke="white" stroke-width="1.25"/>
+</g>
+<g fill="#007b70">
+<path d="M207,19.00 l5,5 -5,5 -5,-5Z" stroke="white" stroke-width="1.1"/>
+<text x="220" y="29" font-size="15" font-weight="680" text-anchor="start" fill="#142c47">EK-100</text>
+<text x="203" y="62" font-size="28" font-weight="700" text-anchor="start" fill="#007b70">15.5%</text>
+<text x="295" y="61" font-size="12" font-weight="500" text-anchor="start" fill="#495b72">avg. mAP</text>
+<polyline stroke="#007b70" stroke-width="2.6" stroke-linejoin="round" fill="none" points="42,160.52 119,164.06 196,167.61 273,175.09 350,182.57"/>
+<path d="M42,155.52 l5,5 -5,5 -5,-5Z" stroke="white" stroke-width="1.1"/>
+<path d="M119,159.06 l5,5 -5,5 -5,-5Z" stroke="white" stroke-width="1.1"/>
+<path d="M196,162.61 l5,5 -5,5 -5,-5Z" stroke="white" stroke-width="1.1"/>
+<path d="M273,170.09 l5,5 -5,5 -5,-5Z" stroke="white" stroke-width="1.1"/>
+<path d="M350,177.57 l5,5 -5,5 -5,-5Z" stroke="white" stroke-width="1.1"/>
+</g>
+</g>
+</svg>
