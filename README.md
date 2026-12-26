@@ -178,6 +178,10 @@ files are distributed here.
 | [`petnet/data.py`](petnet/data.py) | Feature loading, anchor labels and boundary targets |
 | [`petnet/online.py`](petnet/online.py) | Proposal decoding, refinement and online suppression |
 
+## Code Availability
+
+This repository currently provides a partial implementation of PETNet. Some components are temporarily unavailable during the peer-review process. We plan to release the complete implementation upon publication of the paper.
+
 ## Acknowledgments
 
 - [OAT-OSN](https://github.com/YHKimGithub/OAT-OSN) by Kim, Kang and Kim
